@@ -14,7 +14,7 @@
 <h1 align="center">Hi there, I'm Kauan Rafael 👋</h1>
 
 <h3 align="center">
-  Information Technology Student @ UFRN • Python, Django & C/C++
+  Information Technology Student at UFRN • Python, Django & C/C++
 </h3>
 
 <p align="center">
